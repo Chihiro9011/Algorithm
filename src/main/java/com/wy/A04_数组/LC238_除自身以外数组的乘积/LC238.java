@@ -1,0 +1,33 @@
+package com.wy.A04_数组.LC238_除自身以外数组的乘积;
+
+import java.util.Arrays;
+
+//复杂度n
+class Solution {
+    public int[] productExceptSelf(int[] nums) {
+        int n = nums.length;
+        int[] left = new int[nums.length];
+        left[0] = 1;
+        for (int i = 1; i < n; i++) {
+            left[i] = left[i - 1] * nums[i - 1];
+        }
+        int[] right = new int[n];
+        right[n - 1] = 1;
+        for (int i = n - 2; i >= 0; i--) {
+            right[i] = right[i + 1] * nums[i + 1];
+        }
+        int[] ret = new int[n];
+        for (int i = 0; i < n; i++) {
+            ret[i] = left[i] * right[i];
+        }
+        return ret;
+    }
+}
+
+public class LC238 {
+    public static void main(String[] args) {
+        Solution solution = new Solution();
+        int[] nums = {1, 2, 3, 4};
+        System.out.println(Arrays.toString(solution.productExceptSelf(nums)));
+    }
+}
