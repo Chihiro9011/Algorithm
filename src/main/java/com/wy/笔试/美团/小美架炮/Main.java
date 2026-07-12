@@ -1,4 +1,4 @@
-package com.wy.笔试.小美架炮;
+package com.wy.笔试.美团.小美架炮;
 
 import java.io.*;
 import java.util.Arrays;

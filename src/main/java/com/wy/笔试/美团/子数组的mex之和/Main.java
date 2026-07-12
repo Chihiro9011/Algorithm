@@ -1,4 +1,4 @@
-package com.wy.笔试.子数组的mex之和;
+package com.wy.笔试.美团.子数组的mex之和;
 
 import java.io.*;
 import java.util.StringTokenizer;
