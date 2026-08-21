@@ -1,3 +1,5 @@
+package com.wy.笔试.pdd.传送门2;
+
 import java.io.*;
 import java.util.*;
 
